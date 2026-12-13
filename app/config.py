@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(extra="ignore")
 
     # App
-    APP_NAME: str = "AI Developer Assistant"
+    APP_NAME: str = "DevMind AI"
     APP_ENV: str = "development"
     DEBUG: bool = False
     API_KEY: str = Field(min_length=1)

@@ -111,7 +111,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="AI Developer Assistant API",
+    title="DevMind AI API",
     description="""
     AI-powered developer assistant API.
 
@@ -198,7 +198,7 @@ app.include_router(
 
 @app.get("/")
 async def root():
-    return {"message": "AI Developer Assistant API"}
+    return {"message": "DevMind AI API"}
 
 @app.get("/health")
 async def health():

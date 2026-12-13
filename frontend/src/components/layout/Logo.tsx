@@ -19,7 +19,9 @@ export function Logo({ className }: { className?: string }) {
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
       <LogoMark className="size-8" interactive />
-      <span className="text-[0.9375rem] font-semibold tracking-tight text-fg">AI Developer Assistant</span>
+      <span className="text-[0.9375rem] font-semibold tracking-tight text-fg">
+        DevMind <span className="text-accent">AI</span>
+      </span>
     </span>
   );
 }

@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">🤖 AI Developer Assistant</h1>
+  <h1 align="center">🤖 DevMind AI</h1>
   <p align="center">
     A production-grade, AI-powered developer assistant built with <strong>FastAPI</strong>, <strong>LangChain</strong>, <strong>LangGraph</strong>, <strong>RAG</strong>, and <strong>Agentic AI</strong> — featuring multi-agent orchestration, hybrid search, streaming responses, and a modern React frontend.
   </p>
@@ -43,7 +43,7 @@
 
 ## 🌟 Overview
 
-**AI Developer Assistant** is a full-stack AI application that combines Retrieval-Augmented Generation (RAG), multi-agent orchestration, and real-time streaming to provide an intelligent developer assistant. Users can chat with the AI, upload knowledge base documents, search the web, perform calculations, and get contextual answers grounded in their own documents — all through a polished, responsive UI.
+**DevMind AI** is a full-stack AI application that combines Retrieval-Augmented Generation (RAG), multi-agent orchestration, and real-time streaming to provide an intelligent developer assistant. Users can chat with the AI, upload knowledge base documents, search the web, perform calculations, and get contextual answers grounded in their own documents — all through a polished, responsive UI.
 
 ---
 

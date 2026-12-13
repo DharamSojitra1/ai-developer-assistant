@@ -1,6 +1,6 @@
-# AI Developer Assistant — Frontend
+# DevMind AI — Frontend
 
-A React + TypeScript + Vite web app for the FastAPI **AI Developer Assistant** backend. It provides authenticated chat (an agent mode and a fast streaming mode), a knowledge base for RAG documents, and a usage dashboard.
+A React + TypeScript + Vite web app for the FastAPI **DevMind AI** backend. It provides authenticated chat (an agent mode and a fast streaming mode), a knowledge base for RAG documents, and a usage dashboard.
 
 It only talks to the endpoints the backend already exposes; nothing in the connected app is mocked.
 
