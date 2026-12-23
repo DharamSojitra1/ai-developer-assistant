@@ -1,7 +1,7 @@
 from typing import Literal
 
 from dotenv import load_dotenv
-from pydantic import Field, model_validator
+from pydantic import Field, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # Populates os.environ for libraries that read keys directly from the
@@ -108,6 +108,12 @@ class Settings(BaseSettings):
     # Privacy
     CHAT_HISTORY_RETENTION_DAYS: int = Field(default=90, ge=1, le=3650)
     LOG_REDACT_TOOL_ARGS: bool = True
+
+    @field_validator("FRONTEND_URL")
+    @classmethod
+    def _normalize_frontend_url(cls, value: str) -> str:
+        """Browsers send origins without a trailing slash; CORS matches exactly."""
+        return value.strip().rstrip("/")
 
     @model_validator(mode="after")
     def _check_chunk_overlap(self) -> "Settings":

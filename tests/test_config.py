@@ -86,6 +86,12 @@ def test_agent_settings_read_from_environment(monkeypatch):
     assert settings.FRONTEND_URL == "https://app.example.com"
 
 
+def test_frontend_url_trailing_slash_is_removed(monkeypatch):
+    monkeypatch.setenv("FRONTEND_URL", " https://app.example.com/ ")
+
+    assert Settings().FRONTEND_URL == "https://app.example.com"
+
+
 @pytest.mark.parametrize(
     ("name", "value"),
     [
